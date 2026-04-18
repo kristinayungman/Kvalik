@@ -1,0 +1,59 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\19 \u0421\u0435\u043C\u0430\u0444\u043E\u0440\u044B \u0438 \u0434\u0435\u0441\u043A\u0440\u0438\u043F\u0442\u043E\u0440\u044B. \u0414\u0438\u0441\u043F\u0435\u0442\u0447\u0435\u0440\\Bil19\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AC394E-76C5-4056-99E5-4F7F208D0AEF}|Bil19\\Bil19.vcxproj|C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\19 \u0421\u0435\u043C\u0430\u0444\u043E\u0440\u044B \u0438 \u0434\u0435\u0441\u043A\u0440\u0438\u043F\u0442\u043E\u0440\u044B. \u0414\u0438\u0441\u043F\u0435\u0442\u0447\u0435\u0440\\Bil19\\Bil19\\Bil19.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E0AC394E-76C5-4056-99E5-4F7F208D0AEF}|Bil19\\Bil19.vcxproj|solutionrelative:Bil19\\Bil19.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F272628-8BAF-4A24-B8E5-EFCE5BAC2C60}|Ispolnit\\Ispolnit.vcxproj|C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\19 \u0421\u0435\u043C\u0430\u0444\u043E\u0440\u044B \u0438 \u0434\u0435\u0441\u043A\u0440\u0438\u043F\u0442\u043E\u0440\u044B. \u0414\u0438\u0441\u043F\u0435\u0442\u0447\u0435\u0440\\Bil19\\Ispolnit\\Ispolnit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9F272628-8BAF-4A24-B8E5-EFCE5BAC2C60}|Ispolnit\\Ispolnit.vcxproj|solutionrelative:Ispolnit\\Ispolnit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ispolnit.cpp",
+              "DocumentMoniker": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\19 \u0421\u0435\u043C\u0430\u0444\u043E\u0440\u044B \u0438 \u0434\u0435\u0441\u043A\u0440\u0438\u043F\u0442\u043E\u0440\u044B. \u0414\u0438\u0441\u043F\u0435\u0442\u0447\u0435\u0440\\Bil19\\Ispolnit\\Ispolnit.cpp",
+              "RelativeDocumentMoniker": "Ispolnit\\Ispolnit.cpp",
+              "ToolTip": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\19 \u0421\u0435\u043C\u0430\u0444\u043E\u0440\u044B \u0438 \u0434\u0435\u0441\u043A\u0440\u0438\u043F\u0442\u043E\u0440\u044B. \u0414\u0438\u0441\u043F\u0435\u0442\u0447\u0435\u0440\\Bil19\\Ispolnit\\Ispolnit.cpp",
+              "RelativeToolTip": "Ispolnit\\Ispolnit.cpp",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwBMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-13T14:02:52.57Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bil19.cpp",
+              "DocumentMoniker": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\19 \u0421\u0435\u043C\u0430\u0444\u043E\u0440\u044B \u0438 \u0434\u0435\u0441\u043A\u0440\u0438\u043F\u0442\u043E\u0440\u044B. \u0414\u0438\u0441\u043F\u0435\u0442\u0447\u0435\u0440\\Bil19\\Bil19\\Bil19.cpp",
+              "RelativeDocumentMoniker": "Bil19\\Bil19.cpp",
+              "ToolTip": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\19 \u0421\u0435\u043C\u0430\u0444\u043E\u0440\u044B \u0438 \u0434\u0435\u0441\u043A\u0440\u0438\u043F\u0442\u043E\u0440\u044B. \u0414\u0438\u0441\u043F\u0435\u0442\u0447\u0435\u0440\\Bil19\\Bil19\\Bil19.cpp",
+              "RelativeToolTip": "Bil19\\Bil19.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-13T14:01:16.492Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

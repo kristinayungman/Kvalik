@@ -1,0 +1,3 @@
+﻿  Bil12.cpp
+C:\Users\Ноутбук\Desktop\ЭКЗАМЕНГариев\12-2 функции в потоках\Bil12\Bil12\Bil12.cpp(37,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Bil12.vcxproj -> C:\Users\Ноутбук\Desktop\ЭКЗАМЕНГариев\12-2 функции в потоках\Bil12\x64\Debug\Bil12.exe

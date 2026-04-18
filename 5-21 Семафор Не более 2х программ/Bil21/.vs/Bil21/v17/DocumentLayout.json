@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\21 \u0421\u0435\u043C\u0430\u0444\u043E\u0440 \u041D\u0435 \u0431\u043E\u043B\u0435\u0435 2\u0445 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\\Bil21\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B3DBBF-889C-4DDE-9B22-D1ED29729555}|Bil21\\Bil21.vcxproj|C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\21 \u0421\u0435\u043C\u0430\u0444\u043E\u0440 \u041D\u0435 \u0431\u043E\u043B\u0435\u0435 2\u0445 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\\Bil21\\Bil21\\Bil21.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E0B3DBBF-889C-4DDE-9B22-D1ED29729555}|Bil21\\Bil21.vcxproj|solutionrelative:Bil21\\Bil21.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bil21.cpp",
+              "DocumentMoniker": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\21 \u0421\u0435\u043C\u0430\u0444\u043E\u0440 \u041D\u0435 \u0431\u043E\u043B\u0435\u0435 2\u0445 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\\Bil21\\Bil21\\Bil21.cpp",
+              "RelativeDocumentMoniker": "Bil21\\Bil21.cpp",
+              "ToolTip": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\21 \u0421\u0435\u043C\u0430\u0444\u043E\u0440 \u041D\u0435 \u0431\u043E\u043B\u0435\u0435 2\u0445 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\\Bil21\\Bil21\\Bil21.cpp",
+              "RelativeToolTip": "Bil21\\Bil21.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-13T14:15:19.218Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

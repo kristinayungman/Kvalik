@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\22 \u0421\u0438\u0441\u0442\u041E\u043F\u043E\u0432\u0435\u0449\u0421\u043E\u0431\u044B\u0442\u0438\u044F4\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil22\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55321898-642A-48A3-B439-84201F2354E0}|Bil22\\Bil22.vcxproj|C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\22 \u0421\u0438\u0441\u0442\u041E\u043F\u043E\u0432\u0435\u0449\u0421\u043E\u0431\u044B\u0442\u0438\u044F4\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil22\\Bil22\\Bil22.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{55321898-642A-48A3-B439-84201F2354E0}|Bil22\\Bil22.vcxproj|solutionrelative:Bil22\\Bil22.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E75AE529-159E-4CF5-8953-3E15862ACDC6}|trigger2\\trigger2.vcxproj|C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\22 \u0421\u0438\u0441\u0442\u041E\u043F\u043E\u0432\u0435\u0449\u0421\u043E\u0431\u044B\u0442\u0438\u044F4\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil22\\trigger2\\trigger2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E75AE529-159E-4CF5-8953-3E15862ACDC6}|trigger2\\trigger2.vcxproj|solutionrelative:trigger2\\trigger2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A16A5B8-588E-4A51-A518-97BCC385CD64}|trigger1\\trigger1.vcxproj|C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\22 \u0421\u0438\u0441\u0442\u041E\u043F\u043E\u0432\u0435\u0449\u0421\u043E\u0431\u044B\u0442\u0438\u044F4\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil22\\trigger1\\trigger1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9A16A5B8-588E-4A51-A518-97BCC385CD64}|trigger1\\trigger1.vcxproj|solutionrelative:trigger1\\trigger1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12DDEB83-3079-4B8B-968B-C3087F0EA73E}|trigger3\\trigger3.vcxproj|C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\22 \u0421\u0438\u0441\u0442\u041E\u043F\u043E\u0432\u0435\u0449\u0421\u043E\u0431\u044B\u0442\u0438\u044F4\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil22\\trigger3\\trigger3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{12DDEB83-3079-4B8B-968B-C3087F0EA73E}|trigger3\\trigger3.vcxproj|solutionrelative:trigger3\\trigger3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 244,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "trigger2.cpp",
+              "DocumentMoniker": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\22 \u0421\u0438\u0441\u0442\u041E\u043F\u043E\u0432\u0435\u0449\u0421\u043E\u0431\u044B\u0442\u0438\u044F4\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil22\\trigger2\\trigger2.cpp",
+              "RelativeDocumentMoniker": "trigger2\\trigger2.cpp",
+              "ToolTip": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\22 \u0421\u0438\u0441\u0442\u041E\u043F\u043E\u0432\u0435\u0449\u0421\u043E\u0431\u044B\u0442\u0438\u044F4\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil22\\trigger2\\trigger2.cpp",
+              "RelativeToolTip": "trigger2\\trigger2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-13T14:19:15.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "trigger3.cpp",
+              "DocumentMoniker": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\22 \u0421\u0438\u0441\u0442\u041E\u043F\u043E\u0432\u0435\u0449\u0421\u043E\u0431\u044B\u0442\u0438\u044F4\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil22\\trigger3\\trigger3.cpp",
+              "RelativeDocumentMoniker": "trigger3\\trigger3.cpp",
+              "ToolTip": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\22 \u0421\u0438\u0441\u0442\u041E\u043F\u043E\u0432\u0435\u0449\u0421\u043E\u0431\u044B\u0442\u0438\u044F4\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil22\\trigger3\\trigger3.cpp",
+              "RelativeToolTip": "trigger3\\trigger3.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-13T14:19:38.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "trigger1.cpp",
+              "DocumentMoniker": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\22 \u0421\u0438\u0441\u0442\u041E\u043F\u043E\u0432\u0435\u0449\u0421\u043E\u0431\u044B\u0442\u0438\u044F4\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil22\\trigger1\\trigger1.cpp",
+              "RelativeDocumentMoniker": "trigger1\\trigger1.cpp",
+              "ToolTip": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\22 \u0421\u0438\u0441\u0442\u041E\u043F\u043E\u0432\u0435\u0449\u0421\u043E\u0431\u044B\u0442\u0438\u044F4\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil22\\trigger1\\trigger1.cpp",
+              "RelativeToolTip": "trigger1\\trigger1.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-13T14:18:49.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bil22.cpp",
+              "DocumentMoniker": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\22 \u0421\u0438\u0441\u0442\u041E\u043F\u043E\u0432\u0435\u0449\u0421\u043E\u0431\u044B\u0442\u0438\u044F4\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil22\\Bil22\\Bil22.cpp",
+              "RelativeDocumentMoniker": "Bil22\\Bil22.cpp",
+              "ToolTip": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\22 \u0421\u0438\u0441\u0442\u041E\u043F\u043E\u0432\u0435\u0449\u0421\u043E\u0431\u044B\u0442\u0438\u044F4\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil22\\Bil22\\Bil22.cpp",
+              "RelativeToolTip": "Bil22\\Bil22.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-13T14:18:19.563Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

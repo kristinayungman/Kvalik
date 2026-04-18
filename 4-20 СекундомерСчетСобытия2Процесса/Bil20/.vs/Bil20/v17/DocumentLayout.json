@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\20 \u0421\u0435\u043A\u0443\u043D\u0434\u043E\u043C\u0435\u0440\u0421\u0447\u0435\u0442\u0421\u043E\u0431\u044B\u0442\u0438\u044F2\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil20\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4341E10-C557-47DE-828A-85ED3630608F}|Controller\\Controller.vcxproj|C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\20 \u0421\u0435\u043A\u0443\u043D\u0434\u043E\u043C\u0435\u0440\u0421\u0447\u0435\u0442\u0421\u043E\u0431\u044B\u0442\u0438\u044F2\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil20\\Controller\\Controller.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4341E10-C557-47DE-828A-85ED3630608F}|Controller\\Controller.vcxproj|solutionrelative:Controller\\Controller.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70456845-D8A0-40B1-87DA-94ABDC9DFD38}|Bil20\\Bil20.vcxproj|C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\20 \u0421\u0435\u043A\u0443\u043D\u0434\u043E\u043C\u0435\u0440\u0421\u0447\u0435\u0442\u0421\u043E\u0431\u044B\u0442\u0438\u044F2\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil20\\Bil20\\Bil20.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{70456845-D8A0-40B1-87DA-94ABDC9DFD38}|Bil20\\Bil20.vcxproj|solutionrelative:Bil20\\Bil20.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Controller.cpp",
+              "DocumentMoniker": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\20 \u0421\u0435\u043A\u0443\u043D\u0434\u043E\u043C\u0435\u0440\u0421\u0447\u0435\u0442\u0421\u043E\u0431\u044B\u0442\u0438\u044F2\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil20\\Controller\\Controller.cpp",
+              "RelativeDocumentMoniker": "Controller\\Controller.cpp",
+              "ToolTip": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\20 \u0421\u0435\u043A\u0443\u043D\u0434\u043E\u043C\u0435\u0440\u0421\u0447\u0435\u0442\u0421\u043E\u0431\u044B\u0442\u0438\u044F2\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil20\\Controller\\Controller.cpp",
+              "RelativeToolTip": "Controller\\Controller.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-13T14:13:19.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bil20.cpp",
+              "DocumentMoniker": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\20 \u0421\u0435\u043A\u0443\u043D\u0434\u043E\u043C\u0435\u0440\u0421\u0447\u0435\u0442\u0421\u043E\u0431\u044B\u0442\u0438\u044F2\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil20\\Bil20\\Bil20.cpp",
+              "RelativeDocumentMoniker": "Bil20\\Bil20.cpp",
+              "ToolTip": "C:\\Users\\\u041D\u043E\u0443\u0442\u0431\u0443\u043A\\Desktop\\\u042D\u041A\u0417\u0410\u041C\u0415\u041D\u0413\u0430\u0440\u0438\u0435\u0432\\20 \u0421\u0435\u043A\u0443\u043D\u0434\u043E\u043C\u0435\u0440\u0421\u0447\u0435\u0442\u0421\u043E\u0431\u044B\u0442\u0438\u044F2\u041F\u0440\u043E\u0446\u0435\u0441\u0441\u0430\\Bil20\\Bil20\\Bil20.cpp",
+              "RelativeToolTip": "Bil20\\Bil20.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-13T14:08:29.543Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
